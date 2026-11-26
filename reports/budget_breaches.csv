@@ -1,0 +1,11 @@
+month_key,category,budget_amount,spent,variance,breached,over_by
+2026-04,Shopping,8500,10607.43,-2107.43,True,2107.43
+2026-04,Education,3800,4144.09,-344.09,True,344.09
+2026-04,Health,2600,2695.18,-95.18,True,95.18
+2026-05,Shopping,8500,9876.86,-1376.86,True,1376.86
+2026-05,Transport,6800,7019.0,-219.0,True,219.0
+2026-07,Entertainment,2900,3050.47,-150.47,True,150.47
+2026-08,Education,3800,5232.98,-1432.98,True,1432.98
+2026-08,Transport,6800,7119.66,-319.66,True,319.66
+2026-08,Food,13500,13640.9,-140.9,True,140.9
+2026-09,Transport,6800,6805.19,-5.19,True,5.19

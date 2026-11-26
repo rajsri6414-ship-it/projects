@@ -1,0 +1,459 @@
+expense_id,date,date_id,month_key,category,category_id,description,amount,payment_mode,is_refund
+E0001,2026-04-01,20260401,2026-04,Rent,5,Monthly hostel rent,7000.0,Cash,False
+E0002,2026-04-02,20260402,2026-04,Transport,7,Auto fare,98.17,Cash,False
+E0003,2026-04-02,20260402,2026-04,Education,1,Books and stationery,868.62,UPI,False
+E0004,2026-04-02,20260402,2026-04,Education,1,Printing and photocopy,154.64,UPI,False
+E0005,2026-04-03,20260403,2026-04,Education,1,Books and stationery,576.03,Cash,False
+E0006,2026-04-03,20260403,2026-04,Transport,7,Metro recharge,492.76,Debit Card,False
+E0007,2026-04-04,20260404,2026-04,Food,3,Dinner with friends,474.2,UPI,False
+E0008,2026-04-04,20260404,2026-04,Entertainment,2,Movie ticket,397.69,UPI,False
+E0009,2026-04-05,20260405,2026-04,Transport,7,Auto fare,124.78,UPI,False
+E0010,2026-04-05,20260405,2026-04,Transport,7,Auto fare,181.95,Net Banking,False
+E0011,2026-04-05,20260405,2026-04,Food,3,Lunch at canteen,186.67,Debit Card,False
+E0012,2026-04-06,20260406,2026-04,Food,3,Dinner with friends,696.14,UPI,False
+E0013,2026-04-06,20260406,2026-04,Transport,7,Petrol,617.61,Net Banking,False
+E0014,2026-04-06,20260406,2026-04,Health,4,Pharmacy,365.28,Net Banking,False
+E0015,2026-04-07,20260407,2026-04,Education,1,Online course,2434.29,Cash,False
+E0016,2026-04-08,20260408,2026-04,Transport,7,Auto fare,62.81,UPI,False
+E0017,2026-04-08,20260408,2026-04,Utilities,9,Internet bill,676.53,UPI,False
+E0018,2026-04-08,20260408,2026-04,Food,3,Lunch at canteen,219.71,Debit Card,False
+E0019,2026-04-08,20260408,2026-04,Food,3,Tea and coffee,112.15,Credit Card,False
+E0020,2026-04-09,20260409,2026-04,Transport,7,Auto fare,155.53,Cash,False
+E0021,2026-04-09,20260409,2026-04,Food,3,Dinner with friends,524.38,Net Banking,False
+E0022,2026-04-09,20260409,2026-04,Food,3,Groceries,467.56,Debit Card,False
+E0023,2026-04-09,20260409,2026-04,Food,3,Snacks,50.59,Credit Card,False
+E0024,2026-04-09,20260409,2026-04,Food,3,Tea and coffee,119.64,UPI,False
+E0025,2026-04-11,20260411,2026-04,Food,3,Refund - Tea and coffee,-117.44,UPI,True
+E0026,2026-04-13,20260413,2026-04,Food,3,Snacks,181.55,Cash,False
+E0027,2026-04-13,20260413,2026-04,Food,3,Tea and coffee,73.44,Net Banking,False
+E0028,2026-04-14,20260414,2026-04,Food,3,Tea and coffee,33.81,UPI,False
+E0029,2026-04-14,20260414,2026-04,Food,3,Tea and coffee,56.45,Cash,False
+E0030,2026-04-15,20260415,2026-04,Transport,7,Cab ride,554.83,UPI,False
+E0031,2026-04-15,20260415,2026-04,Food,3,Groceries,755.35,Net Banking,False
+E0032,2026-04-15,20260415,2026-04,Entertainment,2,OTT subscription,451.34,UPI,False
+E0033,2026-04-15,20260415,2026-04,Entertainment,2,OTT subscription,236.43,Credit Card,False
+E0034,2026-04-16,20260416,2026-04,Education,1,Printing and photocopy,110.51,Credit Card,False
+E0035,2026-04-16,20260416,2026-04,Shopping,6,Shoes,2099.67,Credit Card,False
+E0036,2026-04-17,20260417,2026-04,Transport,7,Cab ride,492.88,Cash,False
+E0037,2026-04-17,20260417,2026-04,Food,3,Groceries,1022.42,Cash,False
+E0038,2026-04-17,20260417,2026-04,Food,3,Groceries,892.22,Debit Card,False
+E0039,2026-04-17,20260417,2026-04,Food,3,Snacks,80.23,Cash,False
+E0040,2026-04-18,20260418,2026-04,Food,3,Lunch at canteen,129.84,Cash,False
+E0041,2026-04-18,20260418,2026-04,Entertainment,2,Movie ticket,334.58,UPI,False
+E0042,2026-04-18,20260418,2026-04,Food,3,Snacks,59.97,Credit Card,False
+E0043,2026-04-19,20260419,2026-04,Food,3,Dinner with friends,553.83,UPI,False
+E0044,2026-04-20,20260420,2026-04,Food,3,Dinner with friends,611.62,UPI,False
+E0045,2026-04-20,20260420,2026-04,Transport,7,Metro recharge,329.66,UPI,False
+E0046,2026-04-20,20260420,2026-04,Uncategorised,8,Misc payment,67.88,UPI,False
+E0047,2026-04-20,20260420,2026-04,Food,3,Snacks,50.16,UPI,False
+E0048,2026-04-21,20260421,2026-04,Shopping,6,Clothes,2998.21,Credit Card,False
+E0049,2026-04-21,20260421,2026-04,Entertainment,2,Gaming top-up,139.37,UPI,False
+E0050,2026-04-21,20260421,2026-04,Utilities,9,Internet bill,517.66,UPI,False
+E0051,2026-04-21,20260421,2026-04,Food,3,Tea and coffee,50.54,Debit Card,False
+E0052,2026-04-22,20260422,2026-04,Utilities,9,Electricity bill,642.71,Cash,False
+E0053,2026-04-22,20260422,2026-04,Health,4,Gym fee,859.2,UPI,False
+E0054,2026-04-22,20260422,2026-04,Food,3,Lunch at canteen,205.91,Cash,False
+E0055,2026-04-22,20260422,2026-04,Transport,7,Metro recharge,488.29,Cash,False
+E0056,2026-04-23,20260423,2026-04,Transport,7,Auto fare,112.34,Net Banking,False
+E0057,2026-04-23,20260423,2026-04,Food,3,Dinner with friends,1149.32,Cash,False
+E0058,2026-04-23,20260423,2026-04,Health,4,Doctor consultation,778.66,Net Banking,False
+E0059,2026-04-24,20260424,2026-04,Food,3,Lunch at canteen,126.75,UPI,False
+E0060,2026-04-25,20260425,2026-04,Transport,7,Cab ride,438.43,UPI,False
+E0061,2026-04-25,20260425,2026-04,Food,3,Groceries,647.27,UPI,False
+E0062,2026-04-25,20260425,2026-04,Food,3,Lunch at canteen,216.99,Cash,False
+E0063,2026-04-26,20260426,2026-04,Entertainment,2,Movie ticket,341.89,UPI,False
+E0064,2026-04-26,20260426,2026-04,Entertainment,2,OTT subscription,450.59,UPI,False
+E0065,2026-04-26,20260426,2026-04,Shopping,6,Shoes,3125.64,Cash,False
+E0066,2026-04-28,20260428,2026-04,Food,3,Groceries,421.2,UPI,False
+E0067,2026-04-28,20260428,2026-04,Transport,7,Metro recharge,450.12,Credit Card,False
+E0068,2026-04-28,20260428,2026-04,Utilities,9,Mobile recharge,265.09,Cash,False
+E0069,2026-04-29,20260429,2026-04,Transport,7,Cab ride,593.39,Debit Card,False
+E0070,2026-04-29,20260429,2026-04,Food,3,Tea and coffee,116.15,UPI,False
+E0071,2026-04-30,20260430,2026-04,Transport,7,Auto fare,157.86,Debit Card,False
+E0072,2026-04-30,20260430,2026-04,Transport,7,Auto fare,229.15,UPI,False
+E0073,2026-04-30,20260430,2026-04,Shopping,6,Clothes,2383.91,UPI,False
+E0074,2026-04-30,20260430,2026-04,Food,3,Dinner on month end,441.12,UPI,False
+E0075,2026-04-30,20260430,2026-04,Health,4,Doctor consultation,692.04,UPI,False
+E0076,2026-04-30,20260430,2026-04,Entertainment,2,Gaming top-up,452.95,Cash,False
+E0077,2026-05-01,20260501,2026-05,Food,3,Lunch at canteen,157.91,Net Banking,False
+E0078,2026-05-01,20260501,2026-05,Food,3,Lunch at canteen,136.7,UPI,False
+E0079,2026-05-01,20260501,2026-05,Rent,5,Monthly hostel rent,7000.0,Cash,False
+E0080,2026-05-01,20260501,2026-05,Entertainment,2,Movie ticket,213.86,Net Banking,False
+E0081,2026-05-01,20260501,2026-05,Transport,7,Petrol,663.94,Debit Card,False
+E0082,2026-05-01,20260501,2026-05,Food,3,Tea and coffee,110.14,Cash,False
+E0083,2026-05-02,20260502,2026-05,Education,1,Online course,834.35,UPI,False
+E0084,2026-05-03,20260503,2026-05,Food,3,Lunch at canteen,171.4,Cash,False
+E0085,2026-05-03,20260503,2026-05,Food,3,Lunch at canteen,187.83,Credit Card,False
+E0086,2026-05-04,20260504,2026-05,Transport,7,Metro recharge,438.63,UPI,False
+E0087,2026-05-05,20260505,2026-05,Food,3,Tea and coffee,81.57,UPI,False
+E0088,2026-05-06,20260506,2026-05,Transport,7,Cab ride,411.27,Net Banking,False
+E0089,2026-05-06,20260506,2026-05,Food,3,Dinner with friends,992.98,Cash,False
+E0090,2026-05-06,20260506,2026-05,Utilities,9,Internet bill,697.66,UPI,False
+E0091,2026-05-07,20260507,2026-05,Food,3,Tea and coffee,116.11,UPI,False
+E0092,2026-05-08,20260508,2026-05,Food,3,Dinner with friends,612.49,UPI,False
+E0093,2026-05-08,20260508,2026-05,Food,3,Groceries,328.4,UPI,False
+E0094,2026-05-09,20260509,2026-05,Transport,7,Cab ride,538.96,Net Banking,False
+E0095,2026-05-09,20260509,2026-05,Food,3,Groceries,491.04,Debit Card,False
+E0096,2026-05-10,20260510,2026-05,Transport,7,Metro recharge,314.77,UPI,False
+E0097,2026-05-12,20260512,2026-05,Transport,7,Auto fare,136.26,Net Banking,False
+E0098,2026-05-12,20260512,2026-05,Transport,7,Cab ride,438.67,UPI,False
+E0099,2026-05-12,20260512,2026-05,Food,3,Groceries,641.98,UPI,False
+E0100,2026-05-12,20260512,2026-05,Food,3,Lunch at canteen,212.62,Credit Card,False
+E0101,2026-05-13,20260513,2026-05,Education,1,Books and stationery,655.16,Debit Card,False
+E0102,2026-05-13,20260513,2026-05,Entertainment,2,OTT subscription,234.39,Cash,False
+E0103,2026-05-13,20260513,2026-05,Education,1,Printing and photocopy,105.86,Net Banking,False
+E0104,2026-05-14,20260514,2026-05,Education,1,Books and stationery,426.08,Cash,False
+E0105,2026-05-14,20260514,2026-05,Transport,7,Cab ride,422.79,Cash,False
+E0106,2026-05-15,20260515,2026-05,Transport,7,Cab ride,348.8,Cash,False
+E0107,2026-05-15,20260515,2026-05,Food,3,Dinner with friends,652.94,Debit Card,False
+E0108,2026-05-15,20260515,2026-05,Entertainment,2,Movie ticket,240.0,UPI,False
+E0109,2026-05-16,20260516,2026-05,Health,4,Gym fee,813.37,UPI,False
+E0110,2026-05-16,20260516,2026-05,Utilities,9,Internet bill,738.12,Net Banking,False
+E0111,2026-05-17,20260517,2026-05,Transport,7,Cab ride,289.18,UPI,False
+E0112,2026-05-17,20260517,2026-05,Food,3,Dinner with friends,790.83,Credit Card,False
+E0113,2026-05-17,20260517,2026-05,Entertainment,2,Gaming top-up,285.82,Cash,False
+E0114,2026-05-17,20260517,2026-05,Food,3,Tea and coffee,67.96,UPI,False
+E0115,2026-05-18,20260518,2026-05,Food,3,Groceries,343.23,UPI,False
+E0116,2026-05-18,20260518,2026-05,Uncategorised,8,Misc payment,386.38,Cash,False
+E0117,2026-05-18,20260518,2026-05,Shopping,6,Online order accessories,974.09,Net Banking,False
+E0118,2026-05-18,20260518,2026-05,Food,3,Snacks,41.55,UPI,False
+E0119,2026-05-19,20260519,2026-05,Entertainment,2,Gaming top-up,177.77,Cash,False
+E0120,2026-05-20,20260520,2026-05,Transport,7,Auto fare,163.82,UPI,False
+E0121,2026-05-20,20260520,2026-05,Transport,7,Cab ride,291.26,Credit Card,False
+E0122,2026-05-20,20260520,2026-05,Shopping,6,Shoes,3000.52,Credit Card,False
+E0123,2026-05-20,20260520,2026-05,Food,3,Snacks,159.92,Credit Card,False
+E0124,2026-05-21,20260521,2026-05,Utilities,9,Internet bill,685.78,UPI,False
+E0125,2026-05-22,20260522,2026-05,Utilities,9,Mobile recharge,261.08,Debit Card,False
+E0126,2026-05-22,20260522,2026-05,Transport,7,Petrol,958.25,Cash,False
+E0127,2026-05-23,20260523,2026-05,Transport,7,Petrol,506.96,UPI,False
+E0128,2026-05-23,20260523,2026-05,Health,4,Pharmacy,300.01,UPI,False
+E0129,2026-05-23,20260523,2026-05,Food,3,Tea and coffee,66.3,Net Banking,False
+E0130,2026-05-24,20260524,2026-05,Shopping,6,Clothes,2653.74,UPI,False
+E0131,2026-05-24,20260524,2026-05,Food,3,Lunch at canteen,174.05,UPI,False
+E0132,2026-05-25,20260525,2026-05,Entertainment,2,Movie ticket,327.54,UPI,False
+E0133,2026-05-26,20260526,2026-05,Food,3,Dinner with friends,1144.65,Debit Card,False
+E0134,2026-05-27,20260527,2026-05,Food,3,Groceries,1402.14,UPI,False
+E0135,2026-05-27,20260527,2026-05,Health,4,Pharmacy,546.36,Debit Card,False
+E0136,2026-05-27,20260527,2026-05,Shopping,6,Shoes,3248.51,UPI,False
+E0137,2026-05-28,20260528,2026-05,Entertainment,2,Gaming top-up,407.4,UPI,False
+E0138,2026-05-28,20260528,2026-05,Food,3,Groceries,495.0,Debit Card,False
+E0139,2026-05-28,20260528,2026-05,Food,3,Snacks,46.2,UPI,False
+E0140,2026-05-29,20260529,2026-05,Food,3,Dinner with friends,1146.47,Net Banking,False
+E0141,2026-05-29,20260529,2026-05,Health,4,Doctor consultation,570.08,UPI,False
+E0142,2026-05-29,20260529,2026-05,Food,3,Groceries,794.75,UPI,False
+E0143,2026-05-29,20260529,2026-05,Food,3,Lunch at canteen,140.83,Cash,False
+E0144,2026-05-29,20260529,2026-05,Entertainment,2,Movie ticket,425.29,Debit Card,False
+E0145,2026-05-29,20260529,2026-05,Transport,7,Petrol,703.61,UPI,False
+E0146,2026-05-30,20260530,2026-05,Food,3,Groceries,718.81,UPI,False
+E0147,2026-05-31,20260531,2026-05,Transport,7,Auto fare,229.41,Credit Card,False
+E0148,2026-05-31,20260531,2026-05,Transport,7,Cab ride,162.42,Credit Card,False
+E0149,2026-05-31,20260531,2026-05,Food,3,Dinner on month end,479.17,UPI,False
+E0150,2026-05-31,20260531,2026-05,Food,3,Lunch at canteen,229.28,UPI,False
+E0151,2026-05-31,20260531,2026-05,Education,1,Printing and photocopy,145.19,Credit Card,False
+E0152,2026-05-31,20260531,2026-05,Food,3,Refund - Lunch at canteen,-113.93,UPI,True
+E0153,2026-06-01,20260601,2026-06,Rent,5,Monthly hostel rent,7000.0,Cash,False
+E0154,2026-06-02,20260602,2026-06,Entertainment,2,Gaming top-up,160.69,Debit Card,False
+E0155,2026-06-02,20260602,2026-06,Food,3,Tea and coffee,149.99,UPI,False
+E0156,2026-06-03,20260603,2026-06,Food,3,Dinner with friends,804.77,UPI,False
+E0157,2026-06-03,20260603,2026-06,Entertainment,2,OTT subscription,496.87,UPI,False
+E0158,2026-06-03,20260603,2026-06,Shopping,6,Shoes,2655.94,Credit Card,False
+E0159,2026-06-04,20260604,2026-06,Transport,7,Cab ride,524.68,UPI,False
+E0160,2026-06-04,20260604,2026-06,Health,4,Doctor consultation,572.28,Cash,False
+E0161,2026-06-04,20260604,2026-06,Utilities,9,Electricity bill,836.36,Cash,False
+E0162,2026-06-05,20260605,2026-06,Food,3,Snacks,178.7,UPI,False
+E0163,2026-06-06,20260606,2026-06,Transport,7,Cab ride,286.02,Debit Card,False
+E0164,2026-06-06,20260606,2026-06,Food,3,Dinner with friends,884.71,Net Banking,False
+E0165,2026-06-06,20260606,2026-06,Entertainment,2,Movie ticket,365.6,UPI,False
+E0166,2026-06-07,20260607,2026-06,Transport,7,Auto fare,93.28,UPI,False
+E0167,2026-06-07,20260607,2026-06,Entertainment,2,Gaming top-up,205.86,UPI,False
+E0168,2026-06-07,20260607,2026-06,Food,3,Tea and coffee,85.8,UPI,False
+E0169,2026-06-08,20260608,2026-06,Education,1,Books and stationery,869.53,Credit Card,False
+E0170,2026-06-08,20260608,2026-06,Transport,7,Cab ride,204.3,UPI,False
+E0171,2026-06-08,20260608,2026-06,Shopping,6,Clothes,1220.26,UPI,False
+E0172,2026-06-08,20260608,2026-06,Food,3,Groceries,451.47,Cash,False
+E0173,2026-06-08,20260608,2026-06,Food,3,Lunch at canteen,113.89,UPI,False
+E0174,2026-06-08,20260608,2026-06,Transport,7,Metro recharge,488.03,UPI,False
+E0175,2026-06-09,20260609,2026-06,Transport,7,Auto fare,59.1,UPI,False
+E0176,2026-06-09,20260609,2026-06,Food,3,Lunch at canteen,229.88,UPI,False
+E0177,2026-06-09,20260609,2026-06,Utilities,9,Mobile recharge,387.21,UPI,False
+E0178,2026-06-09,20260609,2026-06,Food,3,Snacks,173.59,UPI,False
+E0179,2026-06-11,20260611,2026-06,Food,3,Dinner with friends,1081.37,Credit Card,False
+E0180,2026-06-12,20260612,2026-06,Transport,7,Auto fare,209.57,UPI,False
+E0181,2026-06-12,20260612,2026-06,Transport,7,Cab ride,466.28,UPI,False
+E0182,2026-06-13,20260613,2026-06,Food,3,Dinner with friends,661.88,UPI,False
+E0183,2026-06-13,20260613,2026-06,Entertainment,2,Gaming top-up,280.21,UPI,False
+E0184,2026-06-13,20260613,2026-06,Food,3,Lunch at canteen,137.14,Cash,False
+E0185,2026-06-13,20260613,2026-06,Utilities,9,Mobile recharge,297.35,Cash,False
+E0186,2026-06-13,20260613,2026-06,Education,1,Printing and photocopy,189.68,Cash,False
+E0187,2026-06-13,20260613,2026-06,Food,3,Snacks,190.64,UPI,False
+E0188,2026-06-14,20260614,2026-06,Entertainment,2,Gaming top-up,222.15,Cash,False
+E0189,2026-06-14,20260614,2026-06,Food,3,Groceries,511.36,Cash,False
+E0190,2026-06-15,20260615,2026-06,Health,4,Doctor consultation,362.18,Cash,False
+E0191,2026-06-15,20260615,2026-06,Education,1,Online course,568.93,UPI,False
+E0192,2026-06-15,20260615,2026-06,Shopping,6,Shoes,2661.3,UPI,False
+E0193,2026-06-15,20260615,2026-06,Food,3,Snacks,109.69,Debit Card,False
+E0194,2026-06-16,20260616,2026-06,Transport,7,Cab ride,399.06,UPI,False
+E0195,2026-06-16,20260616,2026-06,Utilities,9,Electricity bill,620.23,UPI,False
+E0196,2026-06-16,20260616,2026-06,Food,3,Groceries,563.31,UPI,False
+E0197,2026-06-16,20260616,2026-06,Transport,7,Metro recharge,540.38,UPI,False
+E0198,2026-06-16,20260616,2026-06,Uncategorised,8,Misc payment,283.53,UPI,False
+E0199,2026-06-18,20260618,2026-06,Transport,7,Cab ride,154.57,Net Banking,False
+E0200,2026-06-19,20260619,2026-06,Food,3,Lunch at canteen,84.37,UPI,False
+E0201,2026-06-19,20260619,2026-06,Shopping,6,Online order accessories,1059.54,Credit Card,False
+E0202,2026-06-19,20260619,2026-06,Education,1,Printing and photocopy,191.14,Net Banking,False
+E0203,2026-06-19,20260619,2026-06,Food,3,Snacks,137.65,UPI,False
+E0204,2026-06-19,20260619,2026-06,Food,3,Tea and coffee,109.56,UPI,False
+E0205,2026-06-20,20260620,2026-06,Food,3,Dinner with friends,1046.56,Cash,False
+E0206,2026-06-20,20260620,2026-06,Health,4,Doctor consultation,674.48,Cash,False
+E0207,2026-06-20,20260620,2026-06,Food,3,Groceries,940.95,Credit Card,False
+E0208,2026-06-20,20260620,2026-06,Entertainment,2,OTT subscription,357.64,Cash,False
+E0209,2026-06-21,20260621,2026-06,Food,3,Dinner with friends,1113.26,UPI,False
+E0211,2026-06-23,20260623,2026-06,Transport,7,Cab ride,574.84,Cash,False
+E0212,2026-06-23,20260623,2026-06,Transport,7,Petrol,470.31,Cash,False
+E0213,2026-06-23,20260623,2026-06,Food,3,Tea and coffee,129.67,UPI,False
+E0214,2026-06-24,20260624,2026-06,Entertainment,2,Gaming top-up,139.69,Debit Card,False
+E0215,2026-06-24,20260624,2026-06,Transport,7,Metro recharge,414.35,Debit Card,False
+E0216,2026-06-24,20260624,2026-06,Education,1,Online course,1076.88,UPI,False
+E0217,2026-06-24,20260624,2026-06,Food,3,Snacks,66.41,UPI,False
+E0218,2026-06-25,20260625,2026-06,Food,3,Dinner with friends,1103.71,UPI,False
+E0219,2026-06-25,20260625,2026-06,Food,3,Lunch at canteen,242.74,UPI,False
+E0220,2026-06-25,20260625,2026-06,Food,3,Lunch at canteen,219.28,Net Banking,False
+E0221,2026-06-26,20260626,2026-06,Transport,7,Petrol,312.07,UPI,False
+E0222,2026-06-26,20260626,2026-06,Food,3,Tea and coffee,34.93,Cash,False
+E0223,2026-06-27,20260627,2026-06,Health,4,Doctor consultation,371.12,UPI,False
+E0224,2026-06-27,20260627,2026-06,Food,3,Snacks,118.43,UPI,False
+E0225,2026-06-28,20260628,2026-06,Food,3,Dinner with friends,947.41,Debit Card,False
+E0226,2026-06-30,20260630,2026-06,Transport,7,Auto fare,67.64,Debit Card,False
+E0227,2026-06-30,20260630,2026-06,Food,3,Dinner on month end,703.37,UPI,False
+E0228,2026-07-01,20260701,2026-07,Rent,5,Monthly hostel rent,7000.0,UPI,False
+E0229,2026-07-01,20260701,2026-07,Entertainment,2,OTT subscription,491.28,Cash,False
+E0230,2026-07-01,20260701,2026-07,Entertainment,2,OTT subscription,347.08,Cash,False
+E0231,2026-07-02,20260702,2026-07,Entertainment,2,Gaming top-up,464.25,Debit Card,False
+E0232,2026-07-02,20260702,2026-07,Transport,7,Metro recharge,329.75,UPI,False
+E0233,2026-07-02,20260702,2026-07,Food,3,Snacks,90.91,UPI,False
+E0234,2026-07-02,20260702,2026-07,Food,3,Tea and coffee,84.58,UPI,False
+E0235,2026-07-03,20260703,2026-07,Transport,7,Auto fare,171.9,UPI,False
+E0236,2026-07-04,20260704,2026-07,Food,3,Dinner with friends,1176.15,UPI,False
+E0237,2026-07-04,20260704,2026-07,Transport,7,Petrol,668.17,UPI,False
+E0238,2026-07-07,20260707,2026-07,Food,3,Lunch at canteen,125.4,UPI,False
+E0239,2026-07-08,20260708,2026-07,Food,3,Lunch at canteen,248.68,Credit Card,False
+E0240,2026-07-08,20260708,2026-07,Entertainment,2,OTT subscription,371.82,Cash,False
+E0241,2026-07-09,20260709,2026-07,Utilities,9,Internet bill,637.05,UPI,False
+E0242,2026-07-09,20260709,2026-07,Food,3,Lunch at canteen,211.35,Credit Card,False
+E0243,2026-07-10,20260710,2026-07,Shopping,6,Clothes,2471.53,UPI,False
+E0244,2026-07-10,20260710,2026-07,Food,3,Groceries,961.01,Cash,False
+E0245,2026-07-10,20260710,2026-07,Food,3,Lunch at canteen,203.43,Credit Card,False
+E0246,2026-07-10,20260710,2026-07,Food,3,Snacks,146.01,UPI,False
+E0247,2026-07-11,20260711,2026-07,Food,3,Tea and coffee,134.36,Credit Card,False
+E0248,2026-07-12,20260712,2026-07,Transport,7,Cab ride,343.81,UPI,False
+E0249,2026-07-12,20260712,2026-07,Entertainment,2,Gaming top-up,329.92,Net Banking,False
+E0250,2026-07-12,20260712,2026-07,Education,1,Printing and photocopy,36.25,UPI,False
+E0251,2026-07-13,20260713,2026-07,Food,3,Snacks,198.15,Debit Card,False
+E0252,2026-07-13,20260713,2026-07,Food,3,Tea and coffee,84.64,UPI,False
+E0253,2026-07-14,20260714,2026-07,Transport,7,Auto fare,224.19,Net Banking,False
+E0254,2026-07-14,20260714,2026-07,Food,3,Dinner with friends,1067.78,Net Banking,False
+E0255,2026-07-14,20260714,2026-07,Food,3,Tea and coffee,106.17,UPI,False
+E0256,2026-07-15,20260715,2026-07,Food,3,Dinner with friends,1104.68,UPI,False
+E0257,2026-07-15,20260715,2026-07,Food,3,Groceries,961.52,UPI,False
+E0258,2026-07-15,20260715,2026-07,Transport,7,Metro recharge,266.55,UPI,False
+E0259,2026-07-15,20260715,2026-07,Food,3,Tea and coffee,79.59,UPI,False
+E0260,2026-07-16,20260716,2026-07,Transport,7,Auto fare,232.57,UPI,False
+E0261,2026-07-16,20260716,2026-07,Food,3,Groceries,1457.79,UPI,False
+E0262,2026-07-16,20260716,2026-07,Food,3,Lunch at canteen,139.15,UPI,False
+E0263,2026-07-16,20260716,2026-07,Transport,7,Metro recharge,512.61,UPI,False
+E0264,2026-07-16,20260716,2026-07,Food,3,Tea and coffee,71.41,Cash,False
+E0265,2026-07-17,20260717,2026-07,Food,3,Refund - Dinner with friends,-732.95,Debit Card,True
+E0266,2026-07-17,20260717,2026-07,Food,3,Tea and coffee,119.56,UPI,False
+E0267,2026-07-18,20260718,2026-07,Utilities,9,Internet bill,547.39,UPI,False
+E0268,2026-07-18,20260718,2026-07,Education,1,Online course,659.54,UPI,False
+E0269,2026-07-19,20260719,2026-07,Utilities,9,Electricity bill,549.58,Net Banking,False
+E0270,2026-07-19,20260719,2026-07,Transport,7,Petrol,777.26,UPI,False
+E0271,2026-07-20,20260720,2026-07,Food,3,Dinner with friends,1005.15,Cash,False
+E0272,2026-07-20,20260720,2026-07,Uncategorised,8,Misc payment,149.62,UPI,False
+E0273,2026-07-21,20260721,2026-07,Transport,7,Auto fare,186.88,UPI,False
+E0274,2026-07-21,20260721,2026-07,Food,3,Lunch at canteen,183.51,UPI,False
+E0275,2026-07-21,20260721,2026-07,Entertainment,2,Movie ticket,229.15,Cash,False
+E0276,2026-07-21,20260721,2026-07,Transport,7,Petrol,356.22,UPI,False
+E0277,2026-07-21,20260721,2026-07,Transport,7,Petrol,477.78,UPI,False
+E0278,2026-07-22,20260722,2026-07,Education,1,Printing and photocopy,196.39,Net Banking,False
+E0279,2026-07-22,20260722,2026-07,Education,1,Printing and photocopy,67.19,UPI,False
+E0280,2026-07-22,20260722,2026-07,Food,3,Tea and coffee,88.76,UPI,False
+E0281,2026-07-23,20260723,2026-07,Food,3,Groceries,586.57,UPI,False
+E0282,2026-07-24,20260724,2026-07,Transport,7,Auto fare,68.08,Net Banking,False
+E0283,2026-07-24,20260724,2026-07,Shopping,6,Shoes,1154.81,Credit Card,False
+E0284,2026-07-24,20260724,2026-07,Shopping,6,Shoes,1921.86,UPI,False
+E0285,2026-07-25,20260725,2026-07,Entertainment,2,Gaming top-up,388.37,Cash,False
+E0286,2026-07-25,20260725,2026-07,Entertainment,2,OTT subscription,428.6,Cash,False
+E0287,2026-07-25,20260725,2026-07,Health,4,Pharmacy,776.55,Credit Card,False
+E0288,2026-07-26,20260726,2026-07,Health,4,Doctor consultation,357.58,Net Banking,False
+E0289,2026-07-26,20260726,2026-07,Shopping,6,Refund - Shoes,-1245.88,Credit Card,True
+E0290,2026-07-27,20260727,2026-07,Health,4,Doctor consultation,382.27,Credit Card,False
+E0291,2026-07-27,20260727,2026-07,Food,3,Tea and coffee,148.57,Cash,False
+E0292,2026-07-28,20260728,2026-07,Utilities,9,Electricity bill,641.6,UPI,False
+E0293,2026-07-28,20260728,2026-07,Food,3,Lunch at canteen,107.34,UPI,False
+E0294,2026-07-28,20260728,2026-07,Transport,7,Petrol,678.71,Cash,False
+E0295,2026-07-29,20260729,2026-07,Transport,7,Metro recharge,521.85,Credit Card,False
+E0296,2026-07-29,20260729,2026-07,Shopping,6,Online order accessories,1462.94,Cash,False
+E0297,2026-07-30,20260730,2026-07,Food,3,Dinner with friends,1030.17,UPI,False
+E0298,2026-07-30,20260730,2026-07,Food,3,Snacks,154.66,Cash,False
+E0299,2026-07-31,20260731,2026-07,Transport,7,Auto fare,239.2,UPI,False
+E0300,2026-07-31,20260731,2026-07,Food,3,Dinner on month end,582.89,Cash,False
+E0301,2026-07-31,20260731,2026-07,Health,4,Doctor consultation,703.24,Debit Card,False
+E0302,2026-07-31,20260731,2026-07,Transport,7,Petrol,521.66,Debit Card,False
+E0303,2026-07-31,20260731,2026-07,Education,1,Printing and photocopy,86.87,Cash,False
+E0304,2026-07-31,20260731,2026-07,Food,3,Snacks,58.79,Credit Card,False
+E0305,2026-08-01,20260801,2026-08,Utilities,9,Electricity bill,490.21,Debit Card,False
+E0306,2026-08-01,20260801,2026-08,Rent,5,Monthly hostel rent,7000.0,Credit Card,False
+E0307,2026-08-01,20260801,2026-08,Education,1,Online course,2429.02,UPI,False
+E0308,2026-08-02,20260802,2026-08,Food,3,Dinner with friends,718.51,UPI,False
+E0309,2026-08-02,20260802,2026-08,Health,4,Gym fee,718.11,UPI,False
+E0310,2026-08-02,20260802,2026-08,Food,3,Tea and coffee,117.27,Credit Card,False
+E0311,2026-08-03,20260803,2026-08,Transport,7,Metro recharge,532.71,UPI,False
+E0312,2026-08-04,20260804,2026-08,Food,3,Dinner with friends,1184.74,UPI,False
+E0313,2026-08-04,20260804,2026-08,Food,3,Tea and coffee,84.24,UPI,False
+E0314,2026-08-05,20260805,2026-08,Transport,7,Auto fare,181.35,UPI,False
+E0315,2026-08-05,20260805,2026-08,Food,3,Lunch at canteen,82.53,Debit Card,False
+E0316,2026-08-05,20260805,2026-08,Food,3,Lunch at canteen,206.09,Cash,False
+E0317,2026-08-07,20260807,2026-08,Shopping,6,Clothes,1253.55,UPI,False
+E0318,2026-08-07,20260807,2026-08,Food,3,Dinner with friends,754.71,Net Banking,False
+E0319,2026-08-07,20260807,2026-08,Entertainment,2,Gaming top-up,250.48,UPI,False
+E0320,2026-08-07,20260807,2026-08,Food,3,Tea and coffee,38.23,Debit Card,False
+E0321,2026-08-08,20260808,2026-08,Shopping,6,Clothes,1488.16,Cash,False
+E0322,2026-08-09,20260809,2026-08,Food,3,Lunch at canteen,225.93,UPI,False
+E0323,2026-08-10,20260810,2026-08,Food,3,Lunch at canteen,249.31,UPI,False
+E0324,2026-08-10,20260810,2026-08,Food,3,Tea and coffee,84.97,Net Banking,False
+E0325,2026-08-11,20260811,2026-08,Food,3,Lunch at canteen,183.41,UPI,False
+E0326,2026-08-11,20260811,2026-08,Transport,7,Metro recharge,370.71,Cash,False
+E0327,2026-08-11,20260811,2026-08,Food,3,Refund - Lunch at canteen,-163.06,Credit Card,True
+E0328,2026-08-12,20260812,2026-08,Transport,7,Metro recharge,538.15,UPI,False
+E0329,2026-08-12,20260812,2026-08,Entertainment,2,Movie ticket,293.49,UPI,False
+E0330,2026-08-12,20260812,2026-08,Entertainment,2,Movie ticket,328.97,UPI,False
+E0331,2026-08-12,20260812,2026-08,Food,3,Refund - Lunch at canteen,-136.14,UPI,True
+E0332,2026-08-13,20260813,2026-08,Food,3,Dinner with friends,1195.7,Cash,False
+E0333,2026-08-13,20260813,2026-08,Education,1,Printing and photocopy,114.31,UPI,False
+E0334,2026-08-14,20260814,2026-08,Transport,7,Auto fare,140.31,UPI,False
+E0335,2026-08-14,20260814,2026-08,Education,1,Books and stationery,775.59,UPI,False
+E0336,2026-08-14,20260814,2026-08,Transport,7,Metro recharge,341.44,Cash,False
+E0337,2026-08-14,20260814,2026-08,Entertainment,2,OTT subscription,244.61,Debit Card,False
+E0338,2026-08-14,20260814,2026-08,Food,3,Tea and coffee,100.48,Debit Card,False
+E0339,2026-08-15,20260815,2026-08,Entertainment,2,OTT subscription,380.68,UPI,False
+E0340,2026-08-15,20260815,2026-08,Education,1,Printing and photocopy,169.76,Credit Card,False
+E0341,2026-08-16,20260816,2026-08,Shopping,6,Clothes,2367.54,UPI,False
+E0342,2026-08-16,20260816,2026-08,Food,3,Lunch at canteen,156.21,UPI,False
+E0343,2026-08-16,20260816,2026-08,Food,3,Lunch at canteen,224.04,UPI,False
+E0344,2026-08-16,20260816,2026-08,Food,3,Lunch at canteen,201.11,UPI,False
+E0345,2026-08-17,20260817,2026-08,Uncategorised,8,Misc payment,334.95,Cash,False
+E0346,2026-08-17,20260817,2026-08,Transport,7,Petrol,723.8,UPI,False
+E0347,2026-08-18,20260818,2026-08,Health,4,Doctor consultation,651.84,Cash,False
+E0348,2026-08-18,20260818,2026-08,Food,3,Groceries,600.79,UPI,False
+E0349,2026-08-18,20260818,2026-08,Food,3,Refund - Lunch at canteen,-134.04,Cash,True
+E0350,2026-08-19,20260819,2026-08,Transport,7,Cab ride,251.77,UPI,False
+E0351,2026-08-19,20260819,2026-08,Entertainment,2,Gaming top-up,294.65,Cash,False
+E0352,2026-08-19,20260819,2026-08,Food,3,Groceries,559.14,Credit Card,False
+E0353,2026-08-19,20260819,2026-08,Food,3,Groceries,688.53,UPI,False
+E0354,2026-08-19,20260819,2026-08,Transport,7,Metro recharge,582.65,Cash,False
+E0355,2026-08-19,20260819,2026-08,Utilities,9,Mobile recharge,330.47,UPI,False
+E0356,2026-08-20,20260820,2026-08,Transport,7,Cab ride,290.6,UPI,False
+E0357,2026-08-20,20260820,2026-08,Food,3,Dinner with friends,906.46,Cash,False
+E0358,2026-08-20,20260820,2026-08,Entertainment,2,Gaming top-up,133.98,UPI,False
+E0359,2026-08-20,20260820,2026-08,Transport,7,Metro recharge,571.63,Credit Card,False
+E0360,2026-08-21,20260821,2026-08,Food,3,Dinner with friends,726.64,UPI,False
+E0361,2026-08-21,20260821,2026-08,Food,3,Groceries,1067.39,Net Banking,False
+E0362,2026-08-21,20260821,2026-08,Utilities,9,Internet bill,791.54,UPI,False
+E0363,2026-08-21,20260821,2026-08,Food,3,Snacks,55.84,UPI,False
+E0364,2026-08-22,20260822,2026-08,Food,3,Dinner with friends,1159.5,Cash,False
+E0365,2026-08-22,20260822,2026-08,Entertainment,2,Refund - Gaming top-up,-47.7,Cash,True
+E0366,2026-08-23,20260823,2026-08,Education,1,Online course,1744.3,UPI,False
+E0367,2026-08-24,20260824,2026-08,Transport,7,Metro recharge,495.52,Debit Card,False
+E0368,2026-08-25,20260825,2026-08,Shopping,6,Clothes,1138.8,UPI,False
+E0369,2026-08-25,20260825,2026-08,Food,3,Dinner with friends,518.04,Credit Card,False
+E0370,2026-08-25,20260825,2026-08,Entertainment,2,Movie ticket,385.35,Cash,False
+E0371,2026-08-26,20260826,2026-08,Health,4,Gym fee,677.08,UPI,False
+E0372,2026-08-26,20260826,2026-08,Food,3,Lunch at canteen,136.7,Net Banking,False
+E0373,2026-08-27,20260827,2026-08,Transport,7,Cab ride,354.07,UPI,False
+E0374,2026-08-28,20260828,2026-08,Transport,7,Metro recharge,461.89,Credit Card,False
+E0375,2026-08-28,20260828,2026-08,Transport,7,Petrol,941.09,UPI,False
+E0376,2026-08-28,20260828,2026-08,Health,4,Pharmacy,319.14,UPI,False
+E0377,2026-08-29,20260829,2026-08,Food,3,Groceries,945.06,UPI,False
+E0378,2026-08-30,20260830,2026-08,Utilities,9,Electricity bill,569.91,UPI,False
+E0379,2026-08-31,20260831,2026-08,Transport,7,Auto fare,123.28,UPI,False
+E0380,2026-08-31,20260831,2026-08,Transport,7,Cab ride,218.69,Credit Card,False
+E0381,2026-08-31,20260831,2026-08,Food,3,Dinner on month end,486.16,UPI,False
+E0382,2026-08-31,20260831,2026-08,Food,3,Lunch at canteen,224.17,UPI,False
+E0383,2026-08-31,20260831,2026-08,Food,3,Snacks,192.24,UPI,False
+E0384,2026-09-01,20260901,2026-09,Food,3,Dinner with friends,690.08,UPI,False
+E0385,2026-09-01,20260901,2026-09,Health,4,Gym fee,678.55,UPI,False
+E0386,2026-09-01,20260901,2026-09,Rent,5,Monthly hostel rent,7000.0,UPI,False
+E0387,2026-09-02,20260902,2026-09,Entertainment,2,Movie ticket,271.53,Cash,False
+E0388,2026-09-02,20260902,2026-09,Education,1,Online course,1016.23,UPI,False
+E0389,2026-09-02,20260902,2026-09,Food,3,Tea and coffee,124.71,Cash,False
+E0390,2026-09-03,20260903,2026-09,Shopping,6,Shoes,3374.19,Cash,False
+E0391,2026-09-03,20260903,2026-09,Food,3,Tea and coffee,67.25,UPI,False
+E0392,2026-09-03,20260903,2026-09,Food,3,Tea and coffee,107.52,UPI,False
+E0393,2026-09-04,20260904,2026-09,Entertainment,2,OTT subscription,420.66,UPI,False
+E0394,2026-09-05,20260905,2026-09,Transport,7,Auto fare,80.99,UPI,False
+E0395,2026-09-05,20260905,2026-09,Food,3,Dinner with friends,751.81,UPI,False
+E0396,2026-09-05,20260905,2026-09,Food,3,Refund - Tea and coffee,-45.85,UPI,True
+E0397,2026-09-05,20260905,2026-09,Food,3,Snacks,135.21,Credit Card,False
+E0398,2026-09-06,20260906,2026-09,Food,3,Lunch at canteen,241.72,Cash,False
+E0399,2026-09-06,20260906,2026-09,Transport,7,Petrol,871.82,Debit Card,False
+E0400,2026-09-08,20260908,2026-09,Utilities,9,Electricity bill,414.09,Credit Card,False
+E0401,2026-09-08,20260908,2026-09,Entertainment,2,Gaming top-up,387.42,UPI,False
+E0402,2026-09-08,20260908,2026-09,Food,3,Groceries,423.37,UPI,False
+E0403,2026-09-08,20260908,2026-09,Food,3,Lunch at canteen,200.3,Net Banking,False
+E0404,2026-09-08,20260908,2026-09,Transport,7,Petrol,673.81,UPI,False
+E0405,2026-09-09,20260909,2026-09,Food,3,Dinner with friends,978.99,Cash,False
+E0406,2026-09-10,20260910,2026-09,Transport,7,Metro recharge,233.55,UPI,False
+E0407,2026-09-10,20260910,2026-09,Utilities,9,Mobile recharge,382.48,UPI,False
+E0408,2026-09-11,20260911,2026-09,Food,3,Groceries,1026.01,Cash,False
+E0409,2026-09-11,20260911,2026-09,Food,3,Groceries,1437.2,UPI,False
+E0410,2026-09-11,20260911,2026-09,Food,3,Lunch at canteen,96.07,Cash,False
+E0411,2026-09-12,20260912,2026-09,Food,3,Dinner with friends,981.9,Debit Card,False
+E0412,2026-09-12,20260912,2026-09,Utilities,9,Internet bill,570.73,Net Banking,False
+E0413,2026-09-12,20260912,2026-09,Food,3,Lunch at canteen,221.39,UPI,False
+E0414,2026-09-13,20260913,2026-09,Food,3,Dinner with friends,727.02,UPI,False
+E0415,2026-09-15,20260915,2026-09,Transport,7,Auto fare,172.12,Debit Card,False
+E0416,2026-09-15,20260915,2026-09,Entertainment,2,Gaming top-up,125.12,Credit Card,False
+E0417,2026-09-15,20260915,2026-09,Food,3,Lunch at canteen,234.54,Cash,False
+E0418,2026-09-15,20260915,2026-09,Food,3,Lunch at canteen,97.6,Credit Card,False
+E0419,2026-09-15,20260915,2026-09,Transport,7,Petrol,838.61,Debit Card,False
+E0420,2026-09-15,20260915,2026-09,Education,1,Printing and photocopy,196.55,UPI,False
+E0421,2026-09-17,20260917,2026-09,Transport,7,Metro recharge,508.35,Credit Card,False
+E0422,2026-09-17,20260917,2026-09,Food,3,Tea and coffee,103.18,UPI,False
+E0423,2026-09-18,20260918,2026-09,Transport,7,Cab ride,570.43,Debit Card,False
+E0424,2026-09-18,20260918,2026-09,Food,3,Dinner with friends,701.34,Debit Card,False
+E0425,2026-09-18,20260918,2026-09,Entertainment,2,Movie ticket,482.07,Cash,False
+E0426,2026-09-18,20260918,2026-09,Education,1,Online course,1110.95,Cash,False
+E0427,2026-09-18,20260918,2026-09,Shopping,6,Online order accessories,226.43,Credit Card,False
+E0428,2026-09-18,20260918,2026-09,Food,3,Tea and coffee,144.51,Debit Card,False
+E0429,2026-09-20,20260920,2026-09,Transport,7,Auto fare,125.34,UPI,False
+E0430,2026-09-20,20260920,2026-09,Shopping,6,Clothes,1382.04,Cash,False
+E0431,2026-09-20,20260920,2026-09,Food,3,Groceries,483.44,Debit Card,False
+E0432,2026-09-20,20260920,2026-09,Food,3,Lunch at canteen,180.99,UPI,False
+E0433,2026-09-20,20260920,2026-09,Entertainment,2,OTT subscription,336.62,Cash,False
+E0434,2026-09-21,20260921,2026-09,Utilities,9,Internet bill,600.59,UPI,False
+E0435,2026-09-21,20260921,2026-09,Health,4,Pharmacy,370.82,UPI,False
+E0436,2026-09-21,20260921,2026-09,Food,3,Tea and coffee,106.24,Cash,False
+E0437,2026-09-22,20260922,2026-09,Shopping,6,Clothes,2170.54,Cash,False
+E0438,2026-09-22,20260922,2026-09,Food,3,Groceries,1143.4,Net Banking,False
+E0439,2026-09-22,20260922,2026-09,Transport,7,Metro recharge,334.71,Debit Card,False
+E0440,2026-09-22,20260922,2026-09,Food,3,Refund - Lunch at canteen,-93.13,Cash,True
+E0441,2026-09-23,20260923,2026-09,Food,3,Dinner with friends,467.46,Cash,False
+E0442,2026-09-24,20260924,2026-09,Transport,7,Auto fare,137.53,UPI,False
+E0443,2026-09-24,20260924,2026-09,Health,4,Gym fee,878.34,UPI,False
+E0444,2026-09-24,20260924,2026-09,Health,4,Pharmacy,559.97,UPI,False
+E0445,2026-09-25,20260925,2026-09,Uncategorised,8,Misc payment,341.11,UPI,False
+E0446,2026-09-25,20260925,2026-09,Entertainment,2,Movie ticket,411.66,UPI,False
+E0447,2026-09-25,20260925,2026-09,Food,3,Snacks,130.2,Cash,False
+E0448,2026-09-26,20260926,2026-09,Education,1,Books and stationery,207.88,Debit Card,False
+E0449,2026-09-26,20260926,2026-09,Food,3,Dinner with friends,619.74,UPI,False
+E0450,2026-09-28,20260928,2026-09,Transport,7,Auto fare,100.0,Cash,False
+E0451,2026-09-28,20260928,2026-09,Food,3,Tea and coffee,48.04,UPI,False
+E0452,2026-09-29,20260929,2026-09,Education,1,Books and stationery,133.52,Credit Card,False
+E0453,2026-09-29,20260929,2026-09,Entertainment,2,Movie ticket,223.77,UPI,False
+E0454,2026-09-29,20260929,2026-09,Transport,7,Petrol,884.58,UPI,False
+E0455,2026-09-29,20260929,2026-09,Transport,7,Petrol,659.35,Credit Card,False
+E0456,2026-09-30,20260930,2026-09,Transport,7,Auto fare,163.18,UPI,False
+E0457,2026-09-30,20260930,2026-09,Transport,7,Cab ride,162.0,UPI,False
+E0459,2026-09-30,20260930,2026-09,Food,3,Groceries,719.78,Net Banking,False
+E0460,2026-09-30,20260930,2026-09,Transport,7,Metro recharge,288.82,UPI,False

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.DS_Store
+.ipynb_checkpoints/
+# Power BI autosave/temp files (keep the .pbix itself)
+*.pbi*.tmp
+
+# SQLite database (rebuilt by run_all.py)
+data/expenses.db

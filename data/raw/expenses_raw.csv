@@ -1,0 +1,466 @@
+expense_id,date,category,description,amount,payment_mode
+E0001,2026-04-01,Rent,Monthly hostel rent,7000.0,Cash
+E0002,2026-04-02,Transport,Auto fare,98.17,Cash
+E0003,2026-04-02,Education,Books and stationery,868.62,UPI
+E0004,02-Apr-2026,Education,Printing and photocopy,154.64,UPI
+E0005,2026-04-03,Education,Books and stationery,576.03,Cash
+E0006,2026-04-03,Transport,Metro recharge,492.76,Debit Card
+E0007,2026-04-04,Food,Dinner with friends,474.2,UPI
+E0008,2026-04-04,Entertainment,Movie ticket,397.69,UPI
+E0009,2026-04-05,Transport,Auto fare,124.78,UPI
+E0010,2026-04-05,Transport,Auto fare,181.95,Net Banking
+E0011,2026-04-05,Food,Lunch at canteen,186.67,Debit Card
+E0012,2026-04-06,Food,Dinner with friends,696.14,UPI
+E0013,2026-04-06,Transport,Petrol,617.61,Net Banking
+E0014,2026-04-06,Health,Pharmacy,365.28,Net Banking
+E0015,07-Apr-2026,Education,Online course,2434.29,Cash
+E0016,2026-04-08,Transport,Auto fare,62.81,UPI
+E0017,2026-04-08,Utilities,Internet bill,676.53,UPI
+E0018,2026-04-08,Food,Lunch at canteen,219.71,Debit Card
+E0019,08-Apr-2026,Food,Tea and coffee,112.15,Credit Card
+E0020,2026-04-09,Transport,Auto fare,155.53,Cash
+E0021,09/04/2026,Food,Dinner with friends,524.38,Net Banking
+E0022,09/04/2026,Food,Groceries,467.56,Debit Card
+E0023,2026-04-09,Food,Snacks,50.59,Credit Card
+E0024,2026-04-09,food,Tea and coffee,119.64,UPI
+E0025,2026-04-11,Food,Refund - Tea and coffee,-117.44,UPI
+E0026,13-Apr-2026,Food,Snacks,181.55,Cash
+E0027,2026-04-13,Food,Tea and coffee,73.44,Net Banking
+E0028,2026-04-14,Food,Tea and coffee,33.81,UPI
+E0029,2026-04-14,Food,Tea and coffee,56.45,Cash
+E0030,2026-04-15,Transport,Cab ride,554.83,UPI
+E0031,15/04/2026,Food,Groceries,755.35,Net Banking
+E0032,15-Apr-2026,,OTT subscription,451.34,UPI
+E0033,15/04/2026,Entertainment,OTT subscription,236.43,Credit Card
+E0034,16-Apr-2026,Education,Printing and photocopy,110.51,Credit Card
+E0035,16-Apr-2026,Shopping,Shoes,2099.67,Credit Card
+E0036,2026-04-17,Transport,Cab ride,492.88,Cash
+E0037,17/04/2026,Food,Groceries,1022.42,Cash
+E0038,2026-04-17,Food,Groceries,892.22,Debit Card
+E0039,2026-04-17,Food,Snacks,80.23,Cash
+E0040,2026-04-18,Food,Lunch at canteen,129.84,Cash
+E0041,2026-04-18,,Movie ticket,334.58,UPI
+E0042,18/04/2026,Food,Snacks,59.97,Credit Card
+E0043,19/04/2026,Food,Dinner with friends,553.83,UPI
+E0044,2026-04-20,Food,Dinner with friends,611.62,UPI
+E0045,2026-04-20,Transport,Metro recharge,329.66,UPI
+E0046,2026-04-20,,Misc payment,67.88,UPI
+E0047,20-Apr-2026,Food,Snacks,50.16,UPI
+E0048,21/04/2026,Shopping,Clothes,2998.21,Credit Card
+E0049,2026-04-21,Entertainment,Gaming top-up,139.37,UPI
+E0050,2026-04-21,Utilities,Internet bill,517.66,UPI
+E0051,2026-04-21,Food,Tea and coffee,50.54,Debit Card
+E0052,2026-04-22,Utilities,Electricity bill,642.71,Cash
+E0053,2026-04-22,Health,Gym fee,859.2,UPI
+E0054,22-Apr-2026,Food,Lunch at canteen,205.91,Cash
+E0055,2026-04-22,Transport,Metro recharge,488.29,Cash
+E0056,23/04/2026,Transport,Auto fare,112.34,Net Banking
+E0057,2026-04-23,Food,Dinner with friends,1149.32,Cash
+E0058,2026-04-23,Health,Doctor consultation,778.66,Net Banking
+E0059,24/04/2026,Food,Lunch at canteen,126.75,UPI
+E0060,2026-04-25,Transport,Cab ride,438.43,UPI
+E0061,2026-04-25,Food,Groceries,647.27,UPI
+E0062,2026-04-25,Food,Lunch at canteen,216.99,Cash
+E0063,2026-04-26,Entertainment,Movie ticket,341.89,UPI
+E0064,2026-04-26,Entertainment,OTT subscription,450.59,UPI
+E0065,2026-04-26,Shopping,Shoes,3125.64,Cash
+E0066,2026-04-28,Food,Groceries,421.2,UPI
+E0067,2026-04-28,Transport,Metro recharge,450.12,Credit Card
+E0068,2026-04-28,Utilities,Mobile recharge,265.09,Cash
+E0069,2026-04-29,Transport,Cab ride,593.39,Debit Card
+E0070,29/04/2026,Food,Tea and coffee,116.15,UPI
+E0071,2026-04-30,Transport,Auto fare,157.86,Debit Card
+E0072,2026-04-30,Transport,Auto fare,229.15,UPI
+E0073,30/04/2026,Shopping,Clothes,2383.91,UPI
+E0074,2026-04-30,Food,Dinner on month end,441.12,UPI
+E0075,2026-04-30,Health,Doctor consultation,692.04,UPI
+E0076,30/04/2026,Entertainment,Gaming top-up,452.95,Cash
+E0077,01/05/2026,Food,Lunch at canteen,157.91,Net Banking
+E0078,2026-05-01,Food,Lunch at canteen,136.7,UPI
+E0079,2026-05-01,Rent,Monthly hostel rent,7000.0,Cash
+E0080,2026-05-01,Entertainment,Movie ticket,213.86,Net Banking
+E0081,01-May-2026,Transport,Petrol,663.94,Debit Card
+E0082,2026-05-01,Food,Tea and coffee,110.14,Cash
+E0083,02-May-2026,Education,Online course,834.35,UPI
+E0083,02-May-2026,Education,Online course,834.35,UPI
+E0084,2026-05-03,Food,Lunch at canteen,171.4,Cash
+E0085,2026-05-03,Food,Lunch at canteen,187.83,Credit Card
+E0086,2026-05-04,Transport,Metro recharge,438.63,UPI
+E0087,2026-05-05,Food,Tea and coffee,81.57,UPI
+E0088,06-May-2026,Transport,Cab ride,411.27,Net Banking
+E0089,2026-05-06,Food,Dinner with friends,992.98,Cash
+E0090,2026-05-06,Utilities,Internet bill,697.66,UPI
+E0091,2026-05-07,Food,Tea and coffee,116.11,UPI
+E0092,2026-05-08,Food,Dinner with friends,612.49,UPI
+E0093,2026-05-08,Food,Groceries,328.4,UPI
+E0094,2026-05-09,Transport,Cab ride,538.96,Net Banking
+E0095,2026-05-09,Food,Groceries,491.04,Debit Card
+E0096,2026-05-10,Transport,Metro recharge,314.77,UPI
+E0097,2026-05-12,Transport,Auto fare,136.26,Net Banking
+E0098,12-May-2026,Transport,Cab ride,438.67,UPI
+E0099,2026-05-12,Food,Groceries,641.98,UPI
+E0100,12-May-2026,Food,Lunch at canteen,212.62,Credit Card
+E0101,2026-05-13,Education,Books and stationery,655.16,Debit Card
+E0102,13/05/2026,Entertainment,OTT subscription,234.39,Cash
+E0103,2026-05-13,Education,Printing and photocopy,105.86,Net Banking
+E0104,14-May-2026,Education,Books and stationery,426.08,Cash
+E0105,14/05/2026,Transport,Cab ride,422.79,Cash
+E0106,2026-05-15,Transport,Cab ride,348.8,Cash
+E0107,2026-05-15,Food,Dinner with friends,652.94,Debit Card
+E0108,2026-05-15,Entertainment,Movie ticket,240.0,UPI
+E0109,2026-05-16,Health,Gym fee,813.37,UPI
+E0110,2026-05-16,Utilities,Internet bill,738.12,Net Banking
+E0111,17/05/2026,Transport,Cab ride,289.18,UPI
+E0112,2026-05-17,Food,Dinner with friends,790.83,Credit Card
+E0113,2026-05-17,Entertainment,Gaming top-up,285.82,Cash
+E0114,2026-05-17,food,Tea and coffee,67.96,UPI
+E0115,2026-05-18,Food,Groceries,343.23,UPI
+E0116,18/05/2026,,Misc payment,386.38,Cash
+E0117,2026-05-18,Shopping,Online order accessories,974.09,Net Banking
+E0118,2026-05-18,Food,Snacks,41.55,UPI
+E0119,2026-05-19,Entertainment,Gaming top-up,177.77,Cash
+E0120,2026-05-20,Transport,Auto fare,163.82,UPI
+E0121,2026-05-20,Transport,Cab ride,291.26,Credit Card
+E0122,2026-05-20,Shopping,Shoes,3000.52,Credit Card
+E0122,2026-05-20,Shopping,Shoes,3000.52,Credit Card
+E0123,2026-05-20,Food,Snacks,159.92,Credit Card
+E0124,2026-05-21,Utilities,Internet bill,685.78,UPI
+E0125,22/05/2026,Utilities,Mobile recharge,261.08,Debit Card
+E0126,2026-05-22,Transport,Petrol,958.25,Cash
+E0127,23-May-2026,Transport,Petrol,506.96,UPI
+E0128,2026-05-23,Health,Pharmacy,300.01,UPI
+E0129,2026-05-23,food,Tea and coffee,66.3,Net Banking
+E0130,24/05/2026,Shopping,Clothes,2653.74,UPI
+E0131,2026-05-24,Food,Lunch at canteen,174.05,UPI
+E0132,2026-05-25,Entertainment,Movie ticket,327.54,UPI
+E0132,2026-05-25,Entertainment,Movie ticket,327.54,UPI
+E0133,2026-05-26,Food,Dinner with friends,1144.65,Debit Card
+E0134,2026-05-27,Food,Groceries,1402.14,UPI
+E0135,2026-05-27,Health,Pharmacy,546.36,Debit Card
+E0136,2026-05-27,Shopping,Shoes,3248.51,UPI
+E0137,2026-05-28,Entertainment,Gaming top-up,407.4,UPI
+E0138,28-May-2026,Food,Groceries,495.0,Debit Card
+E0139,28/05/2026,Food,Snacks,46.2,UPI
+E0140,2026-05-29,Food,Dinner with friends,1146.47,Net Banking
+E0141,29-May-2026,Health,Doctor consultation,570.08,UPI
+E0142,29-May-2026,Food,Groceries,794.75,UPI
+E0143,29/05/2026,Food,Lunch at canteen,140.83,Cash
+E0144,29-May-2026,Entertainment,Movie ticket,425.29,Debit Card
+E0145,29/05/2026,Transport,Petrol,703.61,UPI
+E0146,2026-05-30,,Groceries,718.81,UPI
+E0147,2026-05-31,Transport,Auto fare,229.41,Credit Card
+E0148,31-May-2026,Transport,Cab ride,162.42,Credit Card
+E0149,2026-05-31,Food,Dinner on month end,479.17,UPI
+E0150,31/05/2026,Food,Lunch at canteen,229.28,UPI
+E0151,2026-05-31,Education,Printing and photocopy,145.19,Credit Card
+E0152,2026-05-31,Food,Refund - Lunch at canteen,-113.93,UPI
+E0153,2026-06-01,Rent,Monthly hostel rent,7000.0,Cash
+E0154,2026-06-02,Entertainment,Gaming top-up,160.69,Debit Card
+E0155,2026-06-02,Food,Tea and coffee,149.99,UPI
+E0156,2026-06-03,Food,Dinner with friends,804.77,UPI
+E0157,2026-06-03,Entertainment,OTT subscription,496.87,UPI
+E0158,2026-06-03,Shopping,Shoes,2655.94,Credit Card
+E0159,2026-06-04,Transport,Cab ride,524.68,UPI
+E0160,04/06/2026,Health,Doctor consultation,572.28,Cash
+E0161,2026-06-04,Utilities,Electricity bill,836.36,Cash
+E0162,2026-06-05,Food,Snacks,178.7,UPI
+E0163,2026-06-06,Transport,Cab ride,286.02,Debit Card
+E0164,2026-06-06,Food,Dinner with friends,884.71,Net Banking
+E0165,2026-06-06,Entertainment,Movie ticket,365.6,UPI
+E0166,2026-06-07,Transport,Auto fare,93.28,UPI
+E0167,2026-06-07,Entertainment,Gaming top-up,205.86,UPI
+E0168,2026-06-07,Food,Tea and coffee,85.8,UPI
+E0169,2026-06-08,Education,Books and stationery,869.53,Credit Card
+E0170,2026-06-08,Transport,Cab ride,204.3,UPI
+E0171,2026-06-08,Shopping,Clothes,1220.26,UPI
+E0172,2026-06-08,Food,Groceries,451.47,Cash
+E0173,2026-06-08,Food,Lunch at canteen,113.89,UPI
+E0174,2026-06-08,Transport,Metro recharge,488.03,UPI
+E0175,2026-06-09,Transport,Auto fare,59.1,UPI
+E0176,2026-06-09,Food,Lunch at canteen,229.88,UPI
+E0177,09/06/2026,Utilities,Mobile recharge,387.21,UPI
+E0178,2026-06-09,Food,Snacks,173.59,UPI
+E0179,2026-06-11,Food,Dinner with friends,1081.37,Credit Card
+E0180,2026-06-12,Transport,Auto fare,209.57,UPI
+E0181,2026-06-12,Transport,Cab ride,466.28,UPI
+E0182,2026-06-13,Food,Dinner with friends,661.88,UPI
+E0183,13-Jun-2026,Entertainment,Gaming top-up,280.21,UPI
+E0184,2026-06-13,Food,Lunch at canteen,137.14,Cash
+E0184,2026-06-13,Food,Lunch at canteen,137.14,Cash
+E0185,2026-06-13,Utilities,Mobile recharge,297.35,Cash
+E0186,2026-06-13,Education,Printing and photocopy,189.68,Cash
+E0187,2026-06-13,Food,Snacks,190.64,UPI
+E0188,2026-06-14,,Gaming top-up,222.15,Cash
+E0189,2026-06-14,Food,Groceries,511.36,Cash
+E0190,2026-06-15,Health,Doctor consultation,362.18,Cash
+E0191,15/06/2026,Education,Online course,568.93,UPI
+E0192,15/06/2026,Shopping,Shoes,2661.3,UPI
+E0193,2026-06-15,Food,Snacks,109.69,Debit Card
+E0194,2026-06-16,Transport,Cab ride,399.06,UPI
+E0195,16/06/2026,Utilities,Electricity bill,620.23,UPI
+E0196,2026-06-16,Food,Groceries,563.31,UPI
+E0197,16-Jun-2026,Transport,Metro recharge,540.38,UPI
+E0198,2026-06-16,,Misc payment,283.53,UPI
+E0199,2026-06-18,Transport,Cab ride,154.57,Net Banking
+E0200,2026-06-19,Food,Lunch at canteen,84.37,UPI
+E0201,19/06/2026,Shopping,Online order accessories,1059.54,Credit Card
+E0202,2026-06-19,Education,Printing and photocopy,191.14,Net Banking
+E0203,2026-06-19,Food,Snacks,137.65,UPI
+E0204,2026-06-19,Food,Tea and coffee,109.56,UPI
+E0205,2026-06-20,Food,Dinner with friends,1046.56,Cash
+E0206,2026-06-20,Health,Doctor consultation,674.48,Cash
+E0207,2026-06-20,Food,Groceries,940.95,Credit Card
+E0208,2026-06-20,Entertainment,OTT subscription,357.64,Cash
+E0209,2026-06-21,Food,Dinner with friends,1113.26,UPI
+E0210,not available,Transport,Auto fare,145.22,Debit Card
+E0211,2026-06-23,Transport,Cab ride,574.84,Cash
+E0212,2026-06-23,Transport,Petrol,470.31,Cash
+E0213,23/06/2026,Food,Tea and coffee,129.67,UPI
+E0214,24/06/2026,Entertainment,Gaming top-up,139.69,Debit Card
+E0215,2026-06-24,Transport,Metro recharge,414.35,Debit Card
+E0216,2026-06-24,Education,Online course,1076.88,UPI
+E0217,2026-06-24,Food,Snacks,66.41,UPI
+E0218,2026-06-25,Food,Dinner with friends,1103.71,UPI
+E0219,25-Jun-2026,Food,Lunch at canteen,242.74,UPI
+E0220,2026-06-25,Food,Lunch at canteen,219.28,Net Banking
+E0221,2026-06-26,Transport,Petrol,312.07,UPI
+E0222,2026-06-26,Food,Tea and coffee,34.93,Cash
+E0223,2026-06-27,Health,Doctor consultation,371.12,UPI
+E0224,2026-06-27,Food,Snacks,118.43,UPI
+E0225,28/06/2026,Food,Dinner with friends,947.41,Debit Card
+E0226,30/06/2026,Transport,Auto fare,67.64,Debit Card
+E0227,2026-06-30,Food,Dinner on month end,703.37,UPI
+E0228,01/07/2026,Rent,Monthly hostel rent,7000.0,UPI
+E0229,2026-07-01,Entertainment,OTT subscription,491.28,Cash
+E0230,2026-07-01,Entertainment,OTT subscription,347.08,Cash
+E0231,02/07/2026,Entertainment,Gaming top-up,464.25,Debit Card
+E0232,2026-07-02,,Metro recharge,329.75,UPI
+E0233,2026-07-02,Food,Snacks,90.91,UPI
+E0234,2026-07-02,Food,Tea and coffee,84.58,UPI
+E0235,2026-07-03,Transport,Auto fare,171.9,UPI
+E0236,2026-07-04,Food,Dinner with friends,1176.15,UPI
+E0237,2026-07-04,Transport,Petrol,668.17,UPI
+E0238,2026-07-07,Food,Lunch at canteen,125.4,UPI
+E0239,2026-07-08,Food,Lunch at canteen,248.68,Credit Card
+E0240,08/07/2026,Entertainment,OTT subscription,371.82,Cash
+E0241,09/07/2026,Utilities,Internet bill,637.05,UPI
+E0242,09/07/2026,Food,Lunch at canteen,211.35,Credit Card
+E0243,2026-07-10,Shopping,Clothes,2471.53,UPI
+E0244,2026-07-10,Food,Groceries,961.01,Cash
+E0245,10-Jul-2026,Food,Lunch at canteen,203.43,Credit Card
+E0245,10-Jul-2026,Food,Lunch at canteen,203.43,Credit Card
+E0246,2026-07-10,Food,Snacks,146.01,UPI
+E0247,2026-07-11,Food,Tea and coffee,134.36,Credit Card
+E0248,12-Jul-2026,Transport,Cab ride,343.81,UPI
+E0249,2026-07-12,Entertainment,Gaming top-up,329.92,Net Banking
+E0250,2026-07-12,Education,Printing and photocopy,36.25,UPI
+E0251,2026-07-13,Food,Snacks,198.15,Debit Card
+E0252,2026-07-13,Food,Tea and coffee,84.64,UPI
+E0253,14/07/2026,Transport,Auto fare,224.19,Net Banking
+E0254,2026-07-14,Food,Dinner with friends,1067.78,Net Banking
+E0255,14/07/2026,Food,Tea and coffee,106.17,UPI
+E0256,2026-07-15,Food,Dinner with friends,1104.68,UPI
+E0257,2026-07-15,Food,Groceries,961.52,UPI
+E0258,15-Jul-2026,Transport,Metro recharge,266.55,UPI
+E0259,2026-07-15,Food,Tea and coffee,79.59,UPI
+E0260,2026-07-16,Transport,Auto fare,232.57,UPI
+E0261,16-Jul-2026,Food,Groceries,1457.79,UPI
+E0262,16-Jul-2026,Food,Lunch at canteen,139.15,UPI
+E0263,16/07/2026,Transport,Metro recharge,512.61,UPI
+E0264,16/07/2026,Food,Tea and coffee,71.41,Cash
+E0265,2026-07-17,Food,Refund - Dinner with friends,-732.95,Debit Card
+E0266,2026-07-17,Food,Tea and coffee,119.56,UPI
+E0267,2026-07-18,Utilities,Internet bill,547.39,UPI
+E0268,2026-07-18,Education,Online course,659.54,UPI
+E0269,19-Jul-2026,Utilities,Electricity bill,549.58,Net Banking
+E0270,19/07/2026,Transport,Petrol,777.26,UPI
+E0271,2026-07-20,Food,Dinner with friends,1005.15,Cash
+E0272,2026-07-20,,Misc payment,149.62,UPI
+E0273,2026-07-21,Transport,Auto fare,186.88,UPI
+E0274,21/07/2026,Food,Lunch at canteen,183.51,UPI
+E0275,2026-07-21,Entertainment,Movie ticket,229.15,Cash
+E0276,2026-07-21,Transport,Petrol,356.22,UPI
+E0277,21/07/2026,Transport,Petrol,477.78,UPI
+E0278,2026-07-22,Education,Printing and photocopy,196.39,Net Banking
+E0279,2026-07-22,Education,Printing and photocopy,67.19,UPI
+E0280,22-Jul-2026,Food,Tea and coffee,88.76,UPI
+E0281,2026-07-23,Food,Groceries,586.57,UPI
+E0282,24-Jul-2026,Transport,Auto fare,68.08,Net Banking
+E0283,2026-07-24,Shopping,Shoes,1154.81,Credit Card
+E0284,24/07/2026,Shopping,Shoes,1921.86,UPI
+E0285,2026-07-25,Entertainment,Gaming top-up,388.37,Cash
+E0286,25/07/2026,Entertainment,OTT subscription,428.6,Cash
+E0287,2026-07-25,Health,Pharmacy,776.55,Credit Card
+E0288,2026-07-26,Health,Doctor consultation,357.58,Net Banking
+E0289,2026-07-26,Shopping,Refund - Shoes,-1245.88,Credit Card
+E0290,2026-07-27,Health,Doctor consultation,382.27,Credit Card
+E0291,27/07/2026,Food,Tea and coffee,148.57,Cash
+E0292,2026-07-28,Utilities,Electricity bill,641.6,UPI
+E0293,2026-07-28,Food,Lunch at canteen,107.34,UPI
+E0294,28-Jul-2026,Transport,Petrol,678.71,Cash
+E0295,2026-07-29,Transport,Metro recharge,521.85,Credit Card
+E0296,2026-07-29,Shopping,Online order accessories,1462.94,Cash
+E0297,2026-07-30,Food,Dinner with friends,1030.17,UPI
+E0298,2026-07-30,Food,Snacks,154.66,Cash
+E0299,2026-07-31,Transport ,Auto fare,239.2,UPI
+E0300,2026-07-31,Food,Dinner on month end,582.89,Cash
+E0301,2026-07-31,Health,Doctor consultation,703.24,Debit Card
+E0302,31-Jul-2026,Transport,Petrol,521.66,Debit Card
+E0303,31-Jul-2026,Education,Printing and photocopy,86.87,Cash
+E0304,2026-07-31,Food,Snacks,58.79,Credit Card
+E0305,2026-08-01,Utilities,Electricity bill,490.21,Debit Card
+E0306,01/08/2026,Rent,Monthly hostel rent,7000.0,Credit Card
+E0307,2026-08-01,Education,Online course,2429.02,UPI
+E0308,2026-08-02,Food,Dinner with friends,718.51,UPI
+E0309,02/08/2026,Health,Gym fee,718.11,UPI
+E0310,2026-08-02,Food,Tea and coffee,117.27,Credit Card
+E0311,2026-08-03,Transport,Metro recharge,532.71,UPI
+E0312,2026-08-04,Food,Dinner with friends,1184.74,UPI
+E0313,04/08/2026,Food,Tea and coffee,84.24,UPI
+E0314,2026-08-05,Transport,Auto fare,181.35,UPI
+E0315,2026-08-05,Food,Lunch at canteen,82.53,Debit Card
+E0316,05/08/2026,Food,Lunch at canteen,206.09,Cash
+E0317,07/08/2026,Shopping,Clothes,1253.55,UPI
+E0318,2026-08-07,Food,Dinner with friends,754.71,Net Banking
+E0319,07-Aug-2026,Entertainment,Gaming top-up,250.48,UPI
+E0320,2026-08-07,Food,Tea and coffee,38.23,Debit Card
+E0321,08/08/2026,Shopping,Clothes,1488.16,Cash
+E0322,09-Aug-2026,Food,Lunch at canteen,225.93,UPI
+E0323,2026-08-10,Food,Lunch at canteen,249.31,UPI
+E0324,10/08/2026,Food,Tea and coffee,84.97,Net Banking
+E0325,11/08/2026,Food,Lunch at canteen,183.41,UPI
+E0326,2026-08-11,Transport,Metro recharge,370.71,Cash
+E0327,11/08/2026,Food,Refund - Lunch at canteen,-163.06,Credit Card
+E0328,12/08/2026,Transport,Metro recharge,538.15,UPI
+E0329,2026-08-12,,Movie ticket,293.49,UPI
+E0330,2026-08-12,Entertainment,Movie ticket,328.97,UPI
+E0331,2026-08-12,Food,Refund - Lunch at canteen,-136.14,UPI
+E0332,2026-08-13,Food,Dinner with friends,1195.7,Cash
+E0333,13-Aug-2026,Education,Printing and photocopy,114.31,UPI
+E0334,2026-08-14,Transport ,Auto fare,140.31,UPI
+E0335,2026-08-14,Education,Books and stationery,775.59,UPI
+E0336,2026-08-14,Transport,Metro recharge,341.44,Cash
+E0337,2026-08-14,Entertainment,OTT subscription,244.61,Debit Card
+E0338,14/08/2026,Food,Tea and coffee,100.48,Debit Card
+E0339,2026-08-15,Entertainment,OTT subscription,380.68,UPI
+E0340,2026-08-15,Education,Printing and photocopy,169.76,Credit Card
+E0341,2026-08-16,Shopping,Clothes,2367.54,UPI
+E0342,16/08/2026,Food,Lunch at canteen,156.21,UPI
+E0343,2026-08-16,,Lunch at canteen,224.04,UPI
+E0344,16/08/2026,Food,Lunch at canteen,201.11,UPI
+E0345,2026-08-17,,Misc payment,334.95,Cash
+E0346,17/08/2026,Transport,Petrol,723.8,UPI
+E0347,2026-08-18,Health,Doctor consultation,651.84,Cash
+E0348,2026-08-18,Food,Groceries,600.79,UPI
+E0349,2026-08-18,Food,Refund - Lunch at canteen,-134.04,Cash
+E0350,2026-08-19,Transport,Cab ride,251.77,UPI
+E0351,2026-08-19,Entertainment,Gaming top-up,294.65,Cash
+E0352,2026-08-19,Food,Groceries,559.14,Credit Card
+E0353,2026-08-19,Food,Groceries,688.53,UPI
+E0354,2026-08-19,Transport,Metro recharge,582.65,Cash
+E0355,2026-08-19,Utilities,Mobile recharge,330.47,UPI
+E0356,2026-08-20,Transport,Cab ride,290.6,UPI
+E0357,2026-08-20,Food,Dinner with friends,906.46,Cash
+E0358,2026-08-20,Entertainment,Gaming top-up,133.98,UPI
+E0359,20-Aug-2026,Transport,Metro recharge,571.63,Credit Card
+E0360,2026-08-21,Food,Dinner with friends,726.64,UPI
+E0361,21-Aug-2026,Food,Groceries,1067.39,Net Banking
+E0362,2026-08-21,Utilities,Internet bill,791.54,UPI
+E0363,2026-08-21,Food,Snacks,55.84,UPI
+E0364,2026-08-22,Food,Dinner with friends,1159.5,Cash
+E0365,2026-08-22,Entertainment,Refund - Gaming top-up,-47.7,Cash
+E0366,2026-08-23,Education,Online course,1744.3,UPI
+E0367,2026-08-24,Transport,Metro recharge,495.52,Debit Card
+E0368,2026-08-25,Shopping,Clothes,1138.8,UPI
+E0369,2026-08-25,Food,Dinner with friends,518.04,Credit Card
+E0370,2026-08-25,Entertainment,Movie ticket,385.35,Cash
+E0371,2026-08-26,Health,Gym fee,677.08,UPI
+E0372,2026-08-26,Food,Lunch at canteen,136.7,Net Banking
+E0373,2026-08-27,Transport,Cab ride,354.07,UPI
+E0374,2026-08-28,Transport,Metro recharge,461.89,Credit Card
+E0375,2026-08-28,Transport,Petrol,941.09,UPI
+E0376,28-Aug-2026,Health,Pharmacy,319.14,UPI
+E0377,29/08/2026,Food,Groceries,945.06,UPI
+E0378,30/08/2026,Utilities,Electricity bill,569.91,UPI
+E0379,2026-08-31,Transport,Auto fare,123.28,UPI
+E0380,2026-08-31,Transport,Cab ride,218.69,Credit Card
+E0381,31-Aug-2026,Food,Dinner on month end,486.16,UPI
+E0382,2026-08-31,Food,Lunch at canteen,224.17,UPI
+E0383,2026-08-31,Food,Snacks,192.24,UPI
+E0384,01-Sep-2026,Food,Dinner with friends,690.08,UPI
+E0385,2026-09-01,Health,Gym fee,678.55,UPI
+E0386,2026-09-01,Rent,Monthly hostel rent,7000.0,UPI
+E0387,02-Sep-2026,Entertainment,Movie ticket,271.53,Cash
+E0388,2026-09-02,Education,Online course,1016.23,UPI
+E0389,02/09/2026,Food,Tea and coffee,124.71,Cash
+E0390,03-Sep-2026,Shopping,Shoes,3374.19,Cash
+E0391,03/09/2026,Food,Tea and coffee,67.25,UPI
+E0392,03/09/2026,Food,Tea and coffee,107.52,UPI
+E0393,04/09/2026,Entertainment,OTT subscription,420.66,UPI
+E0394,05/09/2026,Transport,Auto fare,80.99,UPI
+E0395,2026-09-05,Food,Dinner with friends,751.81,UPI
+E0396,2026-09-05,Food,Refund - Tea and coffee,-45.85,UPI
+E0397,05/09/2026,Food,Snacks,135.21,Credit Card
+E0398,2026-09-06,Food,Lunch at canteen,241.72,Cash
+E0399,2026-09-06,Transport,Petrol,871.82,Debit Card
+E0400,2026-09-08,Utilities,Electricity bill,414.09,Credit Card
+E0401,08-Sep-2026,Entertainment,Gaming top-up,387.42,UPI
+E0402,2026-09-08,Food,Groceries,423.37,UPI
+E0403,08/09/2026,Food,Lunch at canteen,200.3,Net Banking
+E0404,08-Sep-2026,Transport,Petrol,673.81,UPI
+E0405,2026-09-09,Food,Dinner with friends,978.99,Cash
+E0406,2026-09-10,Transport,Metro recharge,233.55,UPI
+E0407,2026-09-10,Utilities,Mobile recharge,382.48,UPI
+E0408,11/09/2026,Food,Groceries,1026.01,Cash
+E0409,2026-09-11,Food,Groceries,1437.2,UPI
+E0410,2026-09-11,Food,Lunch at canteen,96.07,Cash
+E0411,12/09/2026,Food,Dinner with friends,981.9,Debit Card
+E0412,2026-09-12,Utilities,Internet bill,570.73,Net Banking
+E0413,12/09/2026,Food,Lunch at canteen,221.39,UPI
+E0414,2026-09-13,Food,Dinner with friends,727.02,UPI
+E0415,2026-09-15,Transport,Auto fare,172.12,Debit Card
+E0416,2026-09-15,Entertainment,Gaming top-up,125.12,Credit Card
+E0417,2026-09-15,Food,Lunch at canteen,234.54,Cash
+E0418,2026-09-15,Food,Lunch at canteen,97.6,Credit Card
+E0419,2026-09-15,Transport,Petrol,838.61,Debit Card
+E0420,2026-09-15,Education,Printing and photocopy,196.55,UPI
+E0421,2026-09-17,Transport,Metro recharge,508.35,Credit Card
+E0422,2026-09-17, FOOD,Tea and coffee,103.18,UPI
+E0423,2026-09-18,Transport,Cab ride,570.43,Debit Card
+E0424,2026-09-18,Food,Dinner with friends,701.34,Debit Card
+E0425,2026-09-18,Entertainment,Movie ticket,482.07,Cash
+E0426,2026-09-18,,Online course,1110.95,Cash
+E0427,2026-09-18,Shopping,Online order accessories,226.43,Credit Card
+E0428,18/09/2026,Food,Tea and coffee,144.51,Debit Card
+E0429,2026-09-20,Transport,Auto fare,125.34,UPI
+E0430,2026-09-20,Shopping,Clothes,1382.04,Cash
+E0431,20/09/2026,Food,Groceries,483.44,Debit Card
+E0432,20-Sep-2026,Food,Lunch at canteen,180.99,UPI
+E0433,2026-09-20,Entertainment,OTT subscription,336.62,Cash
+E0434,2026-09-21,Utilities,Internet bill,600.59,UPI
+E0435,2026-09-21,Health,Pharmacy,370.82,UPI
+E0436,2026-09-21,Food,Tea and coffee,106.24,Cash
+E0437,2026-09-22,Shopping,Clothes,2170.54,Cash
+E0438,22/09/2026,Food,Groceries,1143.4,Net Banking
+E0439,22-Sep-2026,Transport,Metro recharge,334.71,Debit Card
+E0440,2026-09-22,Food,Refund - Lunch at canteen,-93.13,Cash
+E0441,23/09/2026,Food,Dinner with friends,467.46,Cash
+E0442,2026-09-24,Transport,Auto fare,137.53,UPI
+E0443,24-Sep-2026,Health,Gym fee,878.34,UPI
+E0444,2026-09-24,Health,Pharmacy,559.97,UPI
+E0445,2026-09-25,,Misc payment,341.11,UPI
+E0446,25-Sep-2026,Entertainment,Movie ticket,411.66,UPI
+E0447,25/09/2026,Food,Snacks,130.2,Cash
+E0448,2026-09-26,Education,Books and stationery,207.88,Debit Card
+E0449,26/09/2026,Food,Dinner with friends,619.74,UPI
+E0450,2026-09-28,Transport,Auto fare,100.0,Cash
+E0451,28-Sep-2026,Food,Tea and coffee,48.04,UPI
+E0452,2026-09-29,Education,Books and stationery,133.52,Credit Card
+E0453,2026-09-29,Entertainment,Movie ticket,223.77,UPI
+E0454,29-Sep-2026,Transport,Petrol,884.58,UPI
+E0455,29/09/2026,Transport,Petrol,659.35,Credit Card
+E0456,30/09/2026,Transport,Auto fare,163.18,UPI
+E0457,30-Sep-2026,Transport,Cab ride,162.0,UPI
+E0458,not available,Food,Dinner on month end,609.23,Net Banking
+E0459,30/09/2026,Food,Groceries,719.78,Net Banking
+E0460,2026-09-30,Transport,Metro recharge,288.82,UPI
